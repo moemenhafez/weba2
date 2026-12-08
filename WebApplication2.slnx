@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../UMS.BLLV2/UMS.BLLV2.csproj" />
+  <Project Path="../UMS.DALV2/UMS.DALV2.csproj" />
   <Project Path="WebApplication2.csproj" />
 </Solution>
